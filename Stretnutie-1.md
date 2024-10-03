@@ -1,7 +1,3 @@
-# Stretnutie 1
-
-***
-
 ### Dátum 3.10.2024
 ### Prítomný: Štefan Beluško, Tibor Černák, Zuzana Neupauerová, Matej Krajčovič
 ### Zapisovateľ: Matej Krajčovič
