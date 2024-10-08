@@ -17,6 +17,7 @@
 ***
 
 **Práca na stretnutí:**
+
 Počas stretnutia sme splnili všetky body uvedené v agende. Boli vykonané úpravy v katalógu požiadaviek podľa pripomienok.
 
 ***
