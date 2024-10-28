@@ -19,11 +19,15 @@
 
 **Práca na stretnutí:**
 
-Počas stretnutia sme splnili všetky body uvedené v agende. 
+- Dopísali sa posledné úpravy v katalógu požiadaviek (Neupauerová, Černák)
+- Rozdelili sme si kto bude pracovať v ktorej knižnici (Beluško, Černák)
+- Updatli sme issues v Githube (Neupauerová, Krajčovič)
+- Spravili sme úvodnú kostru pre návrh (Krajčovič)
+- Doplnili sme do návrhu náhľad konfiguračného módu (Beluško)
 
 ***
 
 **Rozdelenie úloh na budúci týždeň:**
-- otestovanie knižnice QT (Matej a štefan)
-- otestovanie knižnice ImGui (Tibor a Zuzana)
+- otestovanie knižnice QT (Krajčovič a Beluško)
+- otestovanie knižnice ImGui (Černák a Neupauerová)
 - zdieľanie skúseností (user experience, compatibility) a vyvodenie záveru (všetci)
