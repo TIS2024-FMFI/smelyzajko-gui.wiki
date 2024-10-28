@@ -26,4 +26,4 @@ Počas stretnutia sme splnili všetky body uvedené v agende.
 **Rozdelenie úloh na budúci týždeň:**
 - otestovanie knižnice QT (Matej a štefan)
 - otestovanie knižnice ImGui (Tibor a Zuzana)
-- zdieľanie skúseností a pozorovania a vyvodenie záveru
+- zdieľanie skúseností (user experience, compatibility) a vyvodenie záveru
