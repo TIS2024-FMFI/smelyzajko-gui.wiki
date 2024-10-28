@@ -20,7 +20,7 @@
 **Práca na stretnutí:**
 
 - Dopísali sa posledné úpravy v katalógu požiadaviek (Neupauerová, Černák)
-- Rozdelili sme si kto bude pracovať v ktorej knižnici (Beluško, Černák)
+- Rozdelili sme si kto bude pracovať v ktorej knižnici a vysvetlili si čo v nej budeme vytvárať (Beluško, Černák)
 - Updatli sme issues v Githube (Neupauerová, Krajčovič)
 - Spravili sme úvodnú kostru pre návrh (Krajčovič)
 - Doplnili sme do návrhu náhľad konfiguračného módu (Beluško)
