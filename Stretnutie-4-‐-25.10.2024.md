@@ -23,7 +23,7 @@
 - Rozdelili sme si kto bude pracovať v ktorej knižnici a vysvetlili si čo v nej budeme vytvárať (Beluško, Černák)
 - Updatli sme issues v Githube (Neupauerová, Krajčovič)
 - Spravili sme úvodnú kostru pre návrh (Krajčovič)
-- Doplnili sme do návrhu náhľad konfiguračného módu (Beluško)
+- Dokončili sme a doplnili do návrhu náhľad konfiguračného módu (Beluško)
 
 ***
 
