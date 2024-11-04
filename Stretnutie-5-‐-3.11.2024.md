@@ -10,7 +10,7 @@
 
 **Agenda:**
 - spoznávanie knižnice ImGui
-- navrhnúť kapitoly v návrhu
+- navrhnutie kapitôl v návrhu
 - rozdelenie si vypracovania kapitol v návrhu
 - navrhnutie používateľského rozhrania
 
