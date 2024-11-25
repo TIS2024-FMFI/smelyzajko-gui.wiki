@@ -16,10 +16,10 @@
 
 **Práca na stretnutí:**
 - opravenie testovacích scénarov (Krajčovič, Neupauerová)
-- naštudovanie si DEROS (Beluško)
 - komunikacia ohladom nejasností s cvičiacim (Černák)
 - prerozdelenie implementácie podla rád cvičiaceho (Beluško)
 - vytvorenie testovacívh gafických modulov (Krajčovič)
+- naštudovanie si DEROS (Beluško)
 - práca na konfiguračnom móde (Černák, Neupauerová)
 - diskusia o ďalších postupoch implementácie (všetci)
 
