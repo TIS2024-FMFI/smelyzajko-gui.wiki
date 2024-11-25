@@ -28,7 +28,7 @@
 ***
 
 **Rozdelenie úloh na budúci týždeň:**
-- začať pracovať na prehrávacom móde (Krajčovič)
+- dokončiť ďalšie Grafické moduly a začať s Prehrávacím módom (Krajčovič)
 - spojazdniť DEROS (Beluško)
 - pracovať na konfiguračnom móde (Černák, Neuperová)
 - Opravenie chýb v návrhu (všetci)
