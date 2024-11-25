@@ -20,7 +20,7 @@
 - komunikacia ohladom nejasností s cvičiacim (Černák)
 - prerozdelenie implementácie podla rád cvičiaceho (Beluško)
 - vytvorenie testovacívh gafických modulov (Krajčovič)
-- práca na konfiguračnom móde (Černák)
+- práca na konfiguračnom móde (Černák, Neupauerová)
 - diskusia o ďalších postupoch implementácie (všetci)
 
 
