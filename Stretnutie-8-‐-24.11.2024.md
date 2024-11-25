@@ -1,0 +1,1 @@
+Zápis zo stretnutia
