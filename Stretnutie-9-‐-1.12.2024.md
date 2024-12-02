@@ -30,5 +30,5 @@
 **Rozdelenie úloh na budúci týždeň:**
 - vytvorenie šablóny, jej štruktúry a načítanie šablóny (Černák)
 - opravenie modulov, aby nebolo okno pre každý modul ale jedno veľké a v ňom boli moduly (Krajčovič, Beluško)
-- nastavenie snapovania do mriežky v konfiguračnom móde (Neupaerová)
+- nastavenie snapovania do mriežky v konfiguračnom móde (Neupauerová)
 - opravenie chýb nájdených na stretnutí (všetci)
