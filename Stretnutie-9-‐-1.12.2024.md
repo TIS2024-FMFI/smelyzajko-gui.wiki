@@ -18,8 +18,10 @@
 - vytvorenie widgetov rectangle, button, checkbox, slider (Černák)
 - opravenie chýb v grafických moduloch (Krajčovič)
 - logovanie, spúšťanie, zastavovanie a spätné prehrávanie modulov (Krajčovič)
+- vytvorenie menu pre logovanie a frekvenciu (Neupauerová)
+- sfunkčnenie prepínania logovania a frekvencie (Neupauerová) 
 - 
-
+- 
 
 
 
