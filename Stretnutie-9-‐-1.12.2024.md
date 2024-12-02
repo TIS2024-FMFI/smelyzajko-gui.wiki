@@ -20,7 +20,7 @@
 - logovanie, spúšťanie, zastavovanie a spätné prehrávanie modulov (Krajčovič)
 - vytvorenie menu pre logovanie a frekvenciu (Neupauerová)
 - sfunkčnenie nastavenia logovania a frekvencie (Neupauerová) 
-- opravenie cmake pre os a windows (Beluško)
+- opravenie cmake pre ios a windows (Beluško)
 - 
 
 
