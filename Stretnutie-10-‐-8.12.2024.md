@@ -16,9 +16,9 @@
 ***
 
 **Práca na stretnutí:**
-- opravenie component diagramu (Černák)
+- opravenie component diagramu a triedneho diagramu (Černák)
 - vytvorenie prvej verzie templatingu (Černák)
-- dorobenie triedneho diagramu (Neupaerová)
+- práca na snappingu (Neupaerová)
 - opravovanie chýb s buildovaním (Krajčovič)
 - opravenie chýb v counter module (Krajčovič)
 - opravenie chýb v map module (Beluško)
