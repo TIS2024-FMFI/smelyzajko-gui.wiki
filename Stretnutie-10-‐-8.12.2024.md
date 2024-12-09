@@ -31,5 +31,5 @@
 - opravenie modulu sinusoidy (Beluško)
 - vytvorenie nových modulov (Krajčovič)
 - dorobenie templatingu (Černák)
-- opravenie chýb pri pridávaní objektov (Neupaerová)
+- dokončenie pridávania objektov (Neupaerová)
 - opravenie chýb nájdených na stretnutí (všetci)
