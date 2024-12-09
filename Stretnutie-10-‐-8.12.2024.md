@@ -17,7 +17,7 @@
 
 **Práca na stretnutí:**
 - opravenie component diagramu a triedneho diagramu (Černák)
-- vytvorenie prvej verzie templatingu (Černák)
+- vytvorenie šablóny a štruktúry šablóny, načítanie šablóny (Černák)
 - práca na snappingu (Neupaerová)
 - opravovanie chýb s buildovaním (Krajčovič)
 - opravenie chýb v counter module (Krajčovič)
@@ -29,7 +29,11 @@
 
 **Rozdelenie úloh na budúci týždeň:**
 - opravenie modulu sinusoidy (Beluško)
+- pridanie ďalších funkcií pre API (Beluško)
 - vytvorenie nových modulov (Krajčovič)
-- dorobenie templatingu (Černák)
+- dorobenie logovania k novým modulom (Krajčovič)
+- vytvorenie globálnych klávesových skratiek (Černák)
+- opravenie práce so šablónami (Černák)
 - dokončenie pridávania objektov (Neupaerová)
+- opravenie nastavenia frekvencií (Neupaerová)
 - opravenie chýb nájdených na stretnutí (všetci)
