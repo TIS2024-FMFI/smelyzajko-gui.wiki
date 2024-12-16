@@ -22,6 +22,7 @@
 - vytváranie nového grafického modulu a jeho ladenie (Krajčovič)
 - opravenie snappovania až po kliknutí (Neupauerová)
 - pridanie controls do Menubar + vykresľovanie nových prvkov bez prekrývania (Neupauerová) 
+- opravenie grafických chýb v testovacích moduloch (Krajčovič)
 - prepojenie modulov na grafické prvky (Beluško)
 - vykreslovanie podľa šablóny (Beluško)
 
