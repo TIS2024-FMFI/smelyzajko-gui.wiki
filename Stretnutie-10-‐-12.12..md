@@ -17,8 +17,8 @@
 ***
 
 **Práca na stretnutí:**
--  (Černák)
--  (Černák)
+- Doplnenie UML diahramov (Černák)
+- Vytvorenie a načítanie šablóny (Černák)
 - vytváranie nového grafického modulu a jeho ladenie (Krajčovič)
 - opravenie snappovania až po kliknutí (Neupauerová)
 - pridanie controls do Menubar + vykresľovanie nových prvkov bez prekrývania (Neupauerová) 
@@ -30,7 +30,8 @@
 ***
 
 **Rozdelenie úloh na budúci týždeň:**
-- vytvorenie šablóny, jej štruktúry a načítanie šablóny (Černák)
-- opravenie modulov, aby nebolo okno pre každý modul ale jedno veľké a v ňom boli moduly (Krajčovič, Beluško)
-- nastavenie snapovania do mriežky v konfiguračnom móde (Neupauerová)
+- doladenie vytvorenia šablóny, jej štruktúry a načítanie šablóny + klávesové skratky (Černák)
+- logovanie testovacích modulov (Krajčovič, Beluško)
+- začiatok práca na prehrávacom móde (Krajčovič, Beluško)
+- opravenie menu pre logovanie a frekvenciu pre abstraktnú triedu Module´+ klávesové skratky (Neupauerová)
 - opravenie chýb nájdených na stretnutí (všetci)
